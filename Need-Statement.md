@@ -1,1 +1,0 @@
-The Symphony Bot to automatically play multiple musical instruments safely
