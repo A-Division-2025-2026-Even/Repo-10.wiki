@@ -5,13 +5,6 @@
 
 ## Justification for the material used:
 
-Embodied Energy (EE) represents the total energy required to extract raw materials, manufacture, process, and transport a material before it is used in a product. The embodied energy analysis was performed to evaluate the environmental impact of the materials used in the project and to identify opportunities for energy reduction through material substitution.
-The embodied energy of each component was calculated using:
-EEtotal=Volume×Unit EEEE_{total}=Volume\times Unit\ EEEEtotal​=Volume×Unit EE
-where:
-Volume (m³) = Length × Width × Thickness
-Unit EE (MJ/m³) = Standard embodied energy value of the material
-Total EE (MJ) = Energy associated with that material component
 The calculations show that:
 The Acrylic Sheet contributes a significant portion of embodied energy because acrylic is an energy-intensive material to manufacture.
 The Foam Sheet also contributes considerably due to its relatively large volume.
@@ -29,4 +22,7 @@ Original Total Embodied Energy = 28.25 MJ
 Alternate Material Embodied Energy = 17.76 MJ
 Energy Saved = 10.49 MJ
 Overall Energy Reduction = 37.13%
-This demonstrates that selecting recycled and environmentally friendly materials can substantially reduce the product's environmental footprint while maintaining functionality and performance. Such material optimization contributes to sustainable product design and supports energy conservation objectives.
+
+The selected materials satisfy the functional requirements of the product by providing structural support, protection, durability, manufacturability, and ease of assembly. The embodied energy assessment indicates that the original material combination results in a total embodied energy of 28.25 MJ. By replacing the selected materials with recycled alternatives wherever feasible, the embodied energy is reduced to 17.76 MJ, achieving an overall reduction of 37.13%.
+
+This demonstrates that the design not only meets performance requirements but can also be made significantly more sustainable through responsible material selection and the incorporation of recycled materials.
